@@ -1,0 +1,12 @@
+GITHUB PAGES
+1. Create a new PUBLIC repository named Dopskiy.github.io.
+2. Upload the CONTENTS of the github-pages folder to the root of that repository (not the folder itself).
+3. In Settings > Pages, choose Deploy from a branch, choose main and /(root), then Save.
+4. Once Pages has deployed, open https://dopskiy.github.io
+
+GITHUB PROFILE
+1. Open the Dopskiy/Dopskiy repository.
+2. Replace its README.md contents with profile/README.md and commit.
+3. After GitHub Pages is live, add the website link to your profile.
+
+The site runs without third-party JavaScript or dependencies. The profile README uses optional Shields.io badges. The project is marked In Progress; no unconfirmed TryHackMe ranking is claimed.
